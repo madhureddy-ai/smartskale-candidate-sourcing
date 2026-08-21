@@ -1,48 +1,39 @@
-````markdown
-# SmartSkale – Candidate Sourcing System
+SmartSkale – Candidate Sourcing System
 
 A full-stack candidate sourcing and job application platform built for SmartSkale.
 
 The system provides two primary experiences:
 
-- **Candidates** can create accounts, browse published jobs, complete their application profile, upload documents, and submit applications.
-- **Administrators** can create and manage job requisitions, publish or close openings, review applications, update application status, and export application data.
-
----
-
-# 🚀 Live Demo
-
-### 🌐 Candidate Portal
+Candidates can create accounts, browse published jobs, complete their application profile, upload documents, and submit applications.
+Administrators can create and manage job requisitions, publish or close openings, review applications, update application status, and export application data.
+🚀 Live Demo
+🌐 Candidate Portal
 
 https://smartskale-frontend-v2.onrender.com/
 
-### ⚙️ Backend API
+⚙️ Backend API
 
 https://smartskale-candidate-sourcing.onrender.com/
 
-### 📚 Interactive API Documentation
+📚 Interactive API Documentation
 
 https://smartskale-candidate-sourcing.onrender.com/docs
 
-### 📄 OpenAPI Specification
+📄 OpenAPI Specification
 
 https://smartskale-candidate-sourcing.onrender.com/openapi.json
 
-### 💻 Source Code
+💻 Source Code
 
 https://github.com/madhureddy-ai/smartskale-candidate-sourcing
 
----
-
-# 📌 Project Overview
+📌 Project Overview
 
 SmartSkale Candidate Sourcing System is a full-stack recruitment application designed to manage the workflow from job requisition creation to candidate application submission.
 
 The platform provides separate workflows for candidates and administrators.
 
-## Candidate Workflow
-
-```text
+Candidate Workflow
 Create Account
       ↓
 Candidate Login
@@ -70,11 +61,7 @@ Cover Note
 Submit Application
       ↓
 View Applications
-````
-
-## Admin Workflow
-
-```text
+Admin Workflow
 Admin
   ↓
 Job Requisition Management
@@ -94,8 +81,6 @@ Review Applications
 Update Application Status
   ↓
 Export Applications as CSV
-```
-
 ---
 
 # ✨ Features
