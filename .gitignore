@@ -1,0 +1,18 @@
+# Python
+backend/.venv/
+backend/__pycache__/
+backend/**/*.py[cod]
+
+# Local database and uploaded files
+backend/data/*.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node/Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local environment files
+.env
+.env.*
+!*.example
