@@ -1,18 +1,31 @@
-# Python
-backend/.venv/
-backend/__pycache__/
-backend/**/*.py[cod]
-
-# Local database and uploaded files
-backend/data/*.db
-backend/uploads/*
-!backend/uploads/.gitkeep
-
-# Node/Vite
-frontend/node_modules/
-frontend/dist/
-
-# Local environment files
+# Environment files
 .env
 .env.*
 !*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Uploads
+backend/data/uploads/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# npm cache
+work/npm-cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
