@@ -35,13 +35,18 @@ app = FastAPI(
     lifespan=lifespan,
 )
 
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "https://smartskale-frontend-v2.onrender.com",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
 
 app.include_router(health_router)
 app.include_router(auth_router)
@@ -52,6 +57,7 @@ app.include_router(education_router)
 app.include_router(work_experience_router)
 app.include_router(applications_candidate_router)
 app.include_router(applications_admin_router)
+
 
 app.mount(
     "/uploads",
